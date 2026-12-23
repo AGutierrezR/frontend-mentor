@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap');
+
+:root {
+  --ff-heading: 'Ubuntu', sans-serif;
+  --ff-body: 'Ubuntu', sans-serif;
+
+  --fs-heading-medium: 2rem;
+  --fs-body-default: 1rem;
+  --fs-body-sm: 0.875rem;
+  --fs-body-xs: 0.75rem;
+  --fs-label-default: 0.875rem;
+
+  --fw-normal: 400;
+  --fw-medium: 500;
+  --fw-bold: 700;
+
+  --color-blue-950: hsl(213, 96%, 18%);
+  --color-purple-600: hsl(243, 100%, 62%);
+  --color-blue-300: hsl(228, 100%, 84%);
+  --color-blue-200: hsl(206, 94%, 87%);
+  --color-red-500: hsl(354, 84%, 57%);
+  --color-grey-500: hsl(231, 11%, 63%);
+  --color-purple-200: hsl(229, 24%, 87%);
+  --color-blue-100: hsl(218, 100%, 97%);
+  --color-blue-50: hsl(231, 100%, 99%);
+  --color-white: hsl(0, 100%, 100%);
+
+  --bg-page: var(--color-blue-100);
+
+  --bg-surface-default: var(--color-white);
+  --bg-surface-on-white: var(--color-blue-50);
+  --bg-brand-default: var(--color-blue-950);
+  --bg-brand-hover: hsl(from var(--bg-brand-default) h s calc(l + 10));
+  --bg-brand-light: var(--color-blue-300);
+  --bg-brand-lighter: var(--color-blue-200);
+
+  --bg-accent-default: var(--color-purple-600);
+  --bg-accent-hover: hsl(from var(--bg-accent-default) h s calc(l + 10));
+  --bg-accent-weak: var(--color-blue-50);
+
+  --text-brand-default: var(--color-blue-950);
+  --text-brand-light: var(--color-blue-300);
+  --text-default: var(--color-grey-500);
+  --text-weak: var(--color-purple-200);
+  --text-weakest: var(--color-blue-50);
+
+  --text-placeholder: var(--color-grey-500);
+  --text-danger: var(--color-red-500);
+
+  --label-brand-default: var(--color-blue-950);
+  --label-default: var(--color-grey-500);
+
+  --border-brand-weak: var(--color-blue-200);
+  --border-default: var(--color-grey-500);
+  --border-weak: var(--color-purple-200);
+  --border-weakest: var(--color-white);
+  --border-danger: var(--color-red-500);
+
+  --radius-default: 4px;
+  --radius-150: 12px;
+  --radius-full: 100%;
+
+  --spacing-025: 0.125rem;
+  --spacing-050: 0.25rem;
+  --spacing-100: 0.5rem;
+  --spacing-150: 0.75rem;
+  --spacing-200: 1rem;
+  --spacing-250: 1.25rem;
+  --spacing-300: 1.5rem;
+}
+
+:root {
+  --wrapper-width: clamp(20rem, 100%, 80rem);
+  --gutter: var(--spacing-200);
+}
